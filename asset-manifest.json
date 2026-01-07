@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/searchingJapaneseMusic/static/css/main.08ec77cf.css",
+    "main.js": "/searchingJapaneseMusic/static/js/main.590f53a6.js",
+    "static/js/453.70d106fa.chunk.js": "/searchingJapaneseMusic/static/js/453.70d106fa.chunk.js",
+    "index.html": "/searchingJapaneseMusic/index.html",
+    "main.08ec77cf.css.map": "/searchingJapaneseMusic/static/css/main.08ec77cf.css.map",
+    "main.590f53a6.js.map": "/searchingJapaneseMusic/static/js/main.590f53a6.js.map",
+    "453.70d106fa.chunk.js.map": "/searchingJapaneseMusic/static/js/453.70d106fa.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.08ec77cf.css",
+    "static/js/main.590f53a6.js"
+  ]
+}
